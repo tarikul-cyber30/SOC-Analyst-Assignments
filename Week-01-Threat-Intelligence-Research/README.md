@@ -34,4 +34,8 @@
 ### MITRE ATT&CK Navigator Layer
 > Open [`SolarWinds-Attack.json`](./SolarWinds-Attack.json) in [MITRE ATT&CK Navigator](https://mitre-attack.github.io/attack-navigator/) → **Open Existing Layer** → **Upload from local**.
 
-![MITRE ATT&CK Navigator - SolarWinds SUNBURST](./screenshots/mitre-attack-navigator.png)
+#### High-Resolution Vector Export (SVG)
+![MITRE ATT&CK Navigator - SolarWinds SUNBURST](./screenshots/SolarWinds_SUNBURST_Attack.svg)
+
+#### Browser Screenshot
+![MITRE ATT&CK Navigator Browser View](./screenshots/mitre-attack-navigator.png)
