@@ -39,3 +39,17 @@
 
 #### Browser Screenshot
 ![MITRE ATT&CK Navigator Browser View](./screenshots/mitre-attack-navigator.png)
+
+---
+
+### OpenCTI Platform Deployment & IOC Enrichment
+
+#### 1. OpenCTI Docker Containers (`Ubuntu Server`)
+![OpenCTI Docker Containers Healthy](./screenshots/Screenshot%202026-12-02%20003813.png)
+
+#### 2. OpenCTI Web Interface & Dashboard
+![OpenCTI Login](./screenshots/Screenshot%202026-12-02%20004014.png)
+![OpenCTI Dashboard](./screenshots/Screenshot%202026-12-02%20003856.png)
+
+#### 3. Importing `solarwinds-iocs.json` & Enriched Indicators
+![OpenCTI STIX Import & Indicators](./screenshots/Screenshot%202026-12-02%20003955.png)
