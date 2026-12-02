@@ -31,6 +31,13 @@ SOC-Analyst-Assignments/
     ├── Log-Analysis-Report.md        # Apache Web Server Log Analysis Report
     ├── Week-03-Lab-Manual-Log-Analysis-CLI.docx
     └── screenshots/                  # 9 CLI analysis screenshots
+└── Week-04-Windows-Log-Analysis/
+    ├── README.md                     # Lab summary, scripts & visual evidence
+    ├── Windows-Log-Analysis-Report.md
+    ├── Detect-BruteForce.ps1         # Automated brute-force detector
+    ├── Analyze-SecurityLogs.ps1      # 24-hour Security log summary script
+    ├── Week-04-Lab-Manual-Windows-Log-Analysis.docx
+    └── screenshots/                  # 10 PowerShell, Wazuh & Event Viewer screenshots
 ```
 
 ---
@@ -42,6 +49,7 @@ SOC-Analyst-Assignments/
 | **Week 01** | [Threat Intelligence Research — SolarWinds Orion (SUNBURST)](./Week-01-Threat-Intelligence-Research/) | Threat Report, ATT&CK Layer JSON, STIX 2.1 IOCs, OpenCTI Setup, Lab Manual | ✅ Completed |
 | **Week 02** | [Building Your SOC Home Lab (pfSense + Wazuh + Kali + Win 10)](./Week-02-Home-Lab-Setup/) | Host-Only Network, pfSense Firewall, Wazuh SIEM, 3 Active Agents, Network Diagram, Lab Manual | ✅ Completed |
 | **Week 03** | [Log Analysis with CLI Tools (Apache Access Logs)](./Week-03-Log-Analysis-CLI/) | Log Analysis Report, Word Lab Manual, 9 CLI Screenshots | ✅ Completed |
+| **Week 04** | [Windows Log Analysis with PowerShell (`WIN10-VICTIM`)](./Week-04-Windows-Log-Analysis/) | Security Report, `.ps1` Detection Scripts, Wazuh Correlation, Word Lab Manual, 10 Screenshots | ✅ Completed |
 
 ---
 
