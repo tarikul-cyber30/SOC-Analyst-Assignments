@@ -14,12 +14,18 @@ A structured repository documenting hands-on **Security Operations Center (SOC)*
 SOC-Analyst-Assignments/
 ├── README.md
 ├── .gitignore
-└── Week-01-Threat-Intelligence-Research/
-    ├── README.md                     # Lab overview, objectives, & visual evidence
-    ├── SolarWinds-Threat-Report.md   # Full Threat Intelligence Report (APT29 / SUNBURST)
-    ├── SolarWinds-Attack.json        # MITRE ATT&CK Navigator Layer (Enterprise v14)
-    ├── solarwinds-iocs.json          # STIX 2.1 IOC Bundle
-    └── screenshots/                  # MITRE ATT&CK Navigator & verification screenshots
+├── Week-01-Threat-Intelligence-Research/
+│   ├── README.md                     # Lab overview, objectives, & visual evidence
+│   ├── SolarWinds-Threat-Report.md   # Full Threat Intelligence Report (APT29 / SUNBURST)
+│   ├── SolarWinds-Attack.json        # MITRE ATT&CK Navigator Layer (Enterprise v14)
+│   ├── solarwinds-iocs.json          # STIX 2.1 IOC Bundle
+│   ├── Week-01-Lab-Manual-SolarWinds-OpenCTI.docx
+│   └── screenshots/                  # MITRE ATT&CK & OpenCTI screenshots
+└── Week-02-Home-Lab-Setup/
+    ├── README.md                     # Architecture diagram & VM inventory
+    ├── Week-02-Lab-Manual-SOC-Home-Lab.docx
+    ├── network diagram/              # Lab network topology diagram
+    └── screenshots/                  # pfSense, Wazuh, Kali, & Win 10 screenshots
 ```
 
 ---
@@ -28,7 +34,8 @@ SOC-Analyst-Assignments/
 
 | Week | Module / Lab Title | Key Deliverables | Status |
 | :--- | :--- | :--- | :--- |
-| **Week 01** | [Threat Intelligence Research — SolarWinds Orion (SUNBURST)](./Week-01-Threat-Intelligence-Research/) | Threat Report, ATT&CK Layer JSON, STIX 2.1 IOCs, Screenshots | ✅ Completed |
+| **Week 01** | [Threat Intelligence Research — SolarWinds Orion (SUNBURST)](./Week-01-Threat-Intelligence-Research/) | Threat Report, ATT&CK Layer JSON, STIX 2.1 IOCs, OpenCTI Setup, Lab Manual | ✅ Completed |
+| **Week 02** | [Building Your SOC Home Lab (pfSense + Wazuh + Kali + Win 10)](./Week-02-Home-Lab-Setup/) | Host-Only Network, pfSense Firewall, Wazuh SIEM, 3 Active Agents, Network Diagram, Lab Manual | ✅ Completed |
 
 ---
 
