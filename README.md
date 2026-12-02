@@ -26,6 +26,11 @@ SOC-Analyst-Assignments/
     ├── Week-02-Lab-Manual-SOC-Home-Lab.docx
     ├── network diagram/              # Lab network topology diagram
     └── screenshots/                  # pfSense, Wazuh, Kali, & Win 10 screenshots
+└── Week-03-Log-Analysis-CLI/
+    ├── README.md                     # Lab summary & CLI execution evidence
+    ├── Log-Analysis-Report.md        # Apache Web Server Log Analysis Report
+    ├── Week-03-Lab-Manual-Log-Analysis-CLI.docx
+    └── screenshots/                  # 9 CLI analysis screenshots
 ```
 
 ---
@@ -36,6 +41,7 @@ SOC-Analyst-Assignments/
 | :--- | :--- | :--- | :--- |
 | **Week 01** | [Threat Intelligence Research — SolarWinds Orion (SUNBURST)](./Week-01-Threat-Intelligence-Research/) | Threat Report, ATT&CK Layer JSON, STIX 2.1 IOCs, OpenCTI Setup, Lab Manual | ✅ Completed |
 | **Week 02** | [Building Your SOC Home Lab (pfSense + Wazuh + Kali + Win 10)](./Week-02-Home-Lab-Setup/) | Host-Only Network, pfSense Firewall, Wazuh SIEM, 3 Active Agents, Network Diagram, Lab Manual | ✅ Completed |
+| **Week 03** | [Log Analysis with CLI Tools (Apache Access Logs)](./Week-03-Log-Analysis-CLI/) | Log Analysis Report, Word Lab Manual, 9 CLI Screenshots | ✅ Completed |
 
 ---
 
